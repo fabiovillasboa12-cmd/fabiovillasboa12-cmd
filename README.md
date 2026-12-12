@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.webp">
     <img src="banner.webp" alt="FabioXyn" width="100%">
@@ -13,7 +13,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,py,lua&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Cpy%2Clua&theme=dark">
     <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,lua&theme=light" alt="HTML, CSS, JavaScript, TypeScript, Python, Lua">
   </picture>
 </p>
