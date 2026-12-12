@@ -9,6 +9,10 @@
   Estudiante de informática · Me gusta crear webs, scripts en Python y juegos en Roblox.
 </p>
 
+<p align="center">
+  <img src="fetch.svg" alt="FabioXyn@nitro: Acer Nitro ANV16-42, Ryzen 5 240, RTX 5050, 16 GB, 512 GB SSD" width="100%">
+</p>
+
 <h3 align="center">Tecnologías</h3>
 
 <p align="center">
